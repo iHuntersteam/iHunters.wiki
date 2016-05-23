@@ -24,7 +24,7 @@
 ### 2.1 Личности
 Основной url `/api/admin/persons` <br>
 
- **1. Создание новой персоны**(тип запроса POST)<br>
+**1. Создание новой персоны**(тип запроса POST)<br>
   Параметры
 *     1.1 operation_type - create
 *     1.2 middleware_token - длинная строка (надо подумать, как передавать, как геннерить)
@@ -32,7 +32,7 @@
 
 **2. Редактирование персоны**(тип запроса PUT)<br>
     Параметры
-*      1.operation_typ - update
+*      1.operation_type - update
 *      2. middleware_token
 *      3. person_id - целое число
 *      4. new_name - новое имя персоны
@@ -51,5 +51,56 @@
 *       1. operation_type - info
 *       2. person_id - целое число
 
-//TODO
-добавить аналогичную спецификацию по разделам sites и keywords
+### 2.2 Сайты
+Основной url /api/admin/sites <br>
+**Создание нового сайта**, метод POST
+   Параметры
+*       1. operation_type - create
+*       2. middleware_token
+*       3. site_name
+**Редактирование сайта**, метод PUT <br>
+   Параметры
+*      1.operation_type - update
+*      2. middleware_token
+*      3. site_id - целое число
+*      4. new_name - новое имя персоны
+*      5. _method - PUT
+**3. Удаление сайта**( тип запроса DELETE)<br>
+   Параметры
+*      1. operation_type - delete
+*      2. middleware_token
+*      3. site_id - целое число
+*      4. _method - DELETE
+
+**4. Информация о сайте** (тип запроса GET) <br>
+`/api/admin/sites?operation_type=info&site_id=23` <br>
+   Параметры
+*       1. operation_type - info
+*       2. site_id - целое число
+### 2.3 Ключевые слова
+Основной url /api/admin/keywords <br>
+**Создание нового ключевого слова**, метод POST
+   Параметры
+*       1. operation_type - create
+*       2. middleware_token
+*       3. keyword_name
+*       3. person_id - идентификатор личности, которой добавляется ключевое слово
+**Редактирование ключевого слова**, метод PUT <br>
+   Параметры
+*      1. operation_type - update
+*      2. middleware_token
+*      3. keyword_id - целое число
+*      4. new_name - новое имя персоны
+*      5. _method - PUT
+**3. Удаление ключевого слова**( тип запроса DELETE)<br>
+   Параметры
+*      1. operation_type - delete
+*      2. middleware_token
+*      3. keyword_id - целое число
+*      4. _method - DELETE
+
+**4. Информация о ключевом слове** (тип запроса GET) <br>
+`/api/admin/keywords?operation_type=info&site_id=23` <br>
+   Параметры
+*       1. operation_type - info
+*       2. keyword_id - целое число
