@@ -40,8 +40,11 @@
  2. **middleware_token**
  3. **person_id** - целое число
  4. **_method** - DELETE
-4. Информация о персоне, тип запроса GET
+4. Информация о персоне, тип запроса GET <br>
 `/api/admin/persons?operation_type=info&person_id=23` <br>
 Параметры
  1. **operation_type** - info
  2. **person_id** - целое число
+
+//TODO
+добавить аналогичную спецификацию по разделам sites и kewords
