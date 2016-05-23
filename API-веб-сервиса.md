@@ -58,6 +58,7 @@
 *       1. operation_type - create
 *       2. middleware_token
 *       3. site_name
+
 **Редактирование сайта**, метод PUT <br>
    Параметры
 *      1.operation_type - update
@@ -65,6 +66,7 @@
 *      3. site_id - целое число
 *      4. new_name - новое имя персоны
 *      5. _method - PUT
+
 **3. Удаление сайта**( тип запроса DELETE)<br>
    Параметры
 *      1. operation_type - delete
@@ -77,6 +79,7 @@
    Параметры
 *       1. operation_type - info
 *       2. site_id - целое число
+
 ### 2.3 Ключевые слова
 Основной url /api/admin/keywords <br>
 **Создание нового ключевого слова**, метод POST
@@ -85,6 +88,7 @@
 *       2. middleware_token
 *       3. keyword_name
 *       3. person_id - идентификатор личности, которой добавляется ключевое слово
+
 **Редактирование ключевого слова**, метод PUT <br>
    Параметры
 *      1. operation_type - update
@@ -92,6 +96,7 @@
 *      3. keyword_id - целое число
 *      4. new_name - новое имя персоны
 *      5. _method - PUT
+
 **3. Удаление ключевого слова**( тип запроса DELETE)<br>
    Параметры
 *      1. operation_type - delete
