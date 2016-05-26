@@ -46,7 +46,7 @@
 *      1.operation_type - update
 *      2. middleware_token
 *      3. person_id - целое число
-*      4. new_name - новое имя персоны
+*      4. name - новое имя персоны
 *      5. _method - PUT
 
 **3. Удаление персоны**( тип запроса DELETE)<br>
