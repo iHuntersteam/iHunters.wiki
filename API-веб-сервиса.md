@@ -8,7 +8,7 @@
 
 ***
 ## 1.Статистика
-`/api/statistics?type=daily&start_date=21.03.16&finish_date=21.04.16&person_id=21`<br>
+`/api/statistics?type=daily&start_date=21.03.16&finish_date=21.04.16&person_id=21&site_id=3`<br>
 
 **Параметры:**<br>
  * **1.type**- тип статистики (ежедневная, общая).
