@@ -260,4 +260,16 @@ last_scan_date: "1994-01-15"
 `/api/admin/keywords?operation_type=info&site_id=23` <br>
    Параметры
 *       1. operation_type - info
-*       2. keyword_id - целое число
+*       2. keyword_id - целое число<br>
+
+### 2.3 Управление пользователями
+Основной url - /api/admin/user/ <br>
+
+**Создание нового ключевого слова**, метод POST
+роут /api/admin/user/create
+   Параметры
+*       1. username - обязательный
+*       2. password - обязательно
+*       3. email
+*       3. is_admin - (1 - админ, 0 - просто пользователь, по умолчанию 0)
+*       3. my_admin - идентификатор администратора, которому приписать юзера
