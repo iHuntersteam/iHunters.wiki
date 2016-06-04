@@ -21,6 +21,145 @@
 * **4.person_id** - id персоны, по которой отображать статистику<br>
 * **5.site_id** - id сайта, с которого нужна статистика<br>
 
+
+***
+### 1.2 Статистика краулера
+/api/statistics/crawler?type=common
+
+**Параметры:**<br>
+ * **1.type**- тип статистики (для сайта, общая).
+*   common - общая
+*   for_site - для сайта
+* **2.site_id** - идентификатор сайта<br>
+
+Формат ответа<br>
+`data: [
+{
+site_id: 19,
+site_name: "berge.info",
+not_scanned_pages_count: 4,
+not_scanned_pages: [
+{
+id: 8,
+url: "berge.info/rarcwCCa.com",
+site_id: 19,
+found_date_time: "2004-01-12",
+last_scan_date: "1973-06-12"
+},
+{
+id: 45,
+url: "berge.info/nx96M0CX.org",
+site_id: 19,
+found_date_time: "2002-12-04",
+last_scan_date: "1984-03-22"
+},
+{
+id: 57,
+url: "berge.info/atHgYhxC.net",
+site_id: 19,
+found_date_time: "1997-06-03",
+last_scan_date: "1978-08-04"
+},
+{
+id: 75,
+url: "berge.info/rakDvE7I.biz",
+site_id: 19,
+found_date_time: "2000-07-12",
+last_scan_date: "1994-01-15"
+}
+],
+scanned_page_count: 4,
+scanned_pages: [
+{
+id: 20,
+url: "berge.info/rr2qdeit.com",
+site_id: 19,
+found_date_time: "1985-11-18",
+last_scan_date: "2015-03-09"
+},
+{
+id: 41,
+url: "berge.info/oOjZGATf.com",
+site_id: 19,
+found_date_time: "1978-09-08",
+last_scan_date: "1989-08-22"
+},
+{
+id: 61,
+url: "berge.info/QVVPXsBt.com",
+site_id: 19,
+found_date_time: "2006-01-27",
+last_scan_date: "2012-01-13"
+},
+{
+id: 67,
+url: "berge.info/T1Gnr0N2.com",
+site_id: 19,
+found_date_time: "1989-10-25",
+last_scan_date: "2010-05-08"
+}
+],
+all_pages_count: 8,
+all_pages: [
+{
+id: 8,
+url: "berge.info/rarcwCCa.com",
+site_id: 19,
+found_date_time: "2004-01-12",
+last_scan_date: "1973-06-12"
+},
+{
+id: 20,
+url: "berge.info/rr2qdeit.com",
+site_id: 19,
+found_date_time: "1985-11-18",
+last_scan_date: "2015-03-09"
+},
+{
+id: 41,
+url: "berge.info/oOjZGATf.com",
+site_id: 19,
+found_date_time: "1978-09-08",
+last_scan_date: "1989-08-22"
+},
+{
+id: 45,
+url: "berge.info/nx96M0CX.org",
+site_id: 19,
+found_date_time: "2002-12-04",
+last_scan_date: "1984-03-22"
+},
+{
+id: 57,
+url: "berge.info/atHgYhxC.net",
+site_id: 19,
+found_date_time: "1997-06-03",
+last_scan_date: "1978-08-04"
+},
+{
+id: 61,
+url: "berge.info/QVVPXsBt.com",
+site_id: 19,
+found_date_time: "2006-01-27",
+last_scan_date: "2012-01-13"
+},
+{
+id: 67,
+url: "berge.info/T1Gnr0N2.com",
+site_id: 19,
+found_date_time: "1989-10-25",
+last_scan_date: "2010-05-08"
+},
+{
+id: 75,
+url: "berge.info/rakDvE7I.biz",
+site_id: 19,
+found_date_time: "2000-07-12",
+last_scan_date: "1994-01-15"
+}
+]
+},`
+
 ***
 ## 2.Администрирование
 
