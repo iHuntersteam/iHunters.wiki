@@ -262,7 +262,7 @@ last_scan_date: "1994-01-15"
 *       1. operation_type - info
 *       2. keyword_id - целое число<br>
 
-### 2.3 Управление пользователями
+### 2.4 Управление пользователями
 Основной url - /api/admin/user/ <br>
 
 **Создание нового ключевого слова**, метод POST
@@ -272,4 +272,21 @@ last_scan_date: "1994-01-15"
 *       2. password - обязательно
 *       3. email
 *       3. is_admin - (1 - админ, 0 - просто пользователь, по умолчанию 0)
-*       3. my_admin - идентификатор администратора, которому приписать юзера
+*       3. my_admin - идентификатор администратора, которому приписать юзера<br>
+Ответ:
+`{
+    "data": {
+        "user_id": 29,
+        "username": "user_w",
+        "email": "tex@example.com",
+        "is_admin": true,
+        "my_admin": {
+            "admin_username": "bettie.doyle",
+            "admin_id": 2
+        }
+    },
+    "response_info": {
+        "error": false,
+        "errorMessage": "no errors"
+    }
+}`
